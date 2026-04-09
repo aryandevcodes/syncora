@@ -17,6 +17,8 @@
 ---
 
 ## 📌 Overview
+<img width="1536" height="1024" alt="syncora-temp" src="https://github.com/user-attachments/assets/15a80cd2-35d3-4b96-9faf-f08154361fea" />
+
 
 Syncora is designed for teams that need real‑time collaboration without context switching. The platform combines synchronous communication (chat, voice, video, whiteboard) with asynchronous productivity tools (notes, tasks, email, subscriptions) in a single, scalable system.
 
