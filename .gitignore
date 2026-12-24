@@ -92,3 +92,7 @@ scripts/*.pyc
 zego-token-service/node_modules/
 zego-token-service/.env
 src/main/resources/application.yml
+
+# Keystores
+*.p12
+*.jks

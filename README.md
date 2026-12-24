@@ -85,7 +85,6 @@ SYNCORA/
 │  │     └─ db/migration/
 │  └─ test/java/com/...         # Backend tests
 ├─ target/                      # Maven build output
-├─ syncora-https-keystore.p12   # Optional HTTPS keystore
 ├─ syncora_frontend/            # React + Vite frontend
 │  ├─ src/
 │  │  ├─ api/                   # Axios API clients
