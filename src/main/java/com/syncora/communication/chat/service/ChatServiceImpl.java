@@ -412,7 +412,7 @@ public class ChatServiceImpl implements ChatService {
                 .orElseThrow(() -> new ApiException("Message not found"));
 
         // Permission check
-        if (!message.getSenderEmail().equalsIgnoreCase(userEmail) && !deleteForAll) {
+        if (!message.getSenderEmail().equalsIgnoreCase(userEmail)) {
             throw new ApiException("You can delete only your own messages");
         }
 
