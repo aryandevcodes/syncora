@@ -9,11 +9,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white)
 ![React 18](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=061B2B)
 ![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/15a80cd2-35d3-4b96-9faf-f08154361fea" alt="Syncora Platform Overview" width="880" />
-</p>
-
 ---
 
 ## Why Syncora
